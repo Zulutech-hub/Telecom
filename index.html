@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Telecommunication Setup App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Telecommunication Management System</h1>
+
+    <div class="card">
+        <h3>Send SMS</h3>
+        <input type="text" id="phone" placeholder="Phone Number">
+        <textarea id="message" placeholder="Message"></textarea>
+        <button onclick="sendSMS()">Send SMS</button>
+        <p id="smsStatus"></p>
+    </div>
+
+    <div class="card">
+        <h3>Make VoIP Call</h3>
+        <input type="text" id="callNumber" placeholder="Phone Number">
+        <button onclick="makeCall()">Start Call</button>
+        <p id="callStatus"></p>
+    </div>
+
+</body>
+<script src="app.js"></script>
+</html>
